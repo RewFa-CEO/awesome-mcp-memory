@@ -26,6 +26,7 @@ Star counts update live via badges. Sorted by category, not by hype.
 | [EverOS](https://github.com/EverMind-AI/EverOS) | Portable memory layer, local-first & Markdown-native | ![Stars](https://img.shields.io/github/stars/EverMind-AI/EverOS) |
 | [MemOS](https://github.com/MemTensor/MemOS) | Self-evolving memory OS for LLMs & agents | ![Stars](https://img.shields.io/github/stars/MemTensor/MemOS) |
 | [cognee](https://github.com/topoteretes/cognee) | Open-source AI memory platform: memory pipelines for agents | ![Stars](https://img.shields.io/github/stars/topoteretes/cognee) |
+| [MemoryRouter](https://github.com/John-Rood/memoryrouter-sdk) | Hosted memory vault shared across ChatGPT, Claude, Codex and Cursor | ![Stars](https://img.shields.io/github/stars/John-Rood/memoryrouter-sdk) |
 
 **MCP-native memory servers**
 
